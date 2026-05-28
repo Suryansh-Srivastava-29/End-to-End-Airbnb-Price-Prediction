@@ -92,10 +92,6 @@ If you prefer to use Docker, you can install and run the project using a Docker 
 3. **Access the Project**
    - Open a web browser or the appropriate client to access the project.
 
-## Troubleshooting
-
-- If you encounter any issues during the installation process, Contact me at ```kalyanmurapaka274@gmail.com```
-
 
 # Contributing
 
